@@ -1,6 +1,6 @@
 # 交付状态
 
-2026-12-12 UTC。本单元请求的部分结论已完成。固定 Lean 版本为 `4d1de96db67f5b2de3bd6b906a8a253f723b0650`。从 [公开导入入口](../output/SYK.lean) 可访问全部成果。这里的公开指 Lean 模块可见性。私有仓与原始输入未对外发布。
+2026-12-12 UTC。本单元请求的部分结论已完成。固定 Lean 版本为 `4f018ce9560b9e8fb0ccffec36b12e0643a6936a`。从 [公开导入入口](../output/SYK.lean) 可访问全部成果。这里的公开指 Lean 模块可见性。私有仓与原始输入未对外发布。
 
 ## 主结论
 
@@ -15,13 +15,13 @@
 
 | UTC | 本仓提交 | 实际范围 |
 | --- | --- | --- |
-| 03:21 | `cd9d6fe` | 启动及原件封存。 |
-| 04:25 | `287c357` | [选态独立验收](audit/SelectedAudit.txt)，固定谱序及原稿 (6)、次指数极限。 |
-| 05:05 | `9cb17a8` | [六个主声明](audit/ResultAudit.txt)，纯度稿 (2)、(25)、(1) 完成。 |
-| 05:12 | `d6c3fda` | [矩阵与全谱上确界](audit/PhysicalAudit.txt)、[单模精确律](audit/PairBetaAudit.txt) 及实际选窗。 |
-| 05:18 | `15e6013` | [规模插值](audit/SelectionGrowthAudit.txt)、[选态端点](audit/SelectionEndpointAudit.txt) 和 [四阶交叠符号](audit/MajoranaOverlapAudit.txt)。 |
-| 05:20 | `4d1de96` | 仅导入 `SYK` 的 [20 项核验](audit/Delivery.log) 通过。自启动约 119 分钟，包含编写、阅读、等待和编译。 |
-| 05:36 起 | `9d322d5`、`ea19aa5` | 依赖许可、源码与实录索引、原稿引理对照。Lean 文件和工具链保持不变。 |
+| 03:21 | `560857b` | 启动及原件封存。 |
+| 04:25 | `ca4cdc8` | [选态独立验收](audit/SelectedAudit.txt)，固定谱序及原稿 (6)、次指数极限。 |
+| 05:05 | `b91153f` | [六个主声明](audit/ResultAudit.txt)，纯度稿 (2)、(25)、(1) 完成。 |
+| 05:12 | `7b3a0dc` | [矩阵与全谱上确界](audit/PhysicalAudit.txt)、[单模精确律](audit/PairBetaAudit.txt) 及实际选窗。 |
+| 05:18 | `cb84eed` | [规模插值](audit/SelectionGrowthAudit.txt)、[选态端点](audit/SelectionEndpointAudit.txt) 和 [四阶交叠符号](audit/MajoranaOverlapAudit.txt)。 |
+| 05:20 | `4f018ce` | 仅导入 `SYK` 的 [20 项核验](audit/Delivery.log) 通过。自启动约 119 分钟，包含编写、阅读、等待和编译。 |
+| 05:36 起 | `af419b0`、`0cfcd9f` | 依赖许可、源码与实录索引、原稿引理对照。Lean 文件和工具链保持不变。 |
 
 [审计说明](Audit.md) 汇总 46 个审计入口和 131 个正文、依赖及根模块。正式 Lean 共 24,586 行，保守扣除全部上游、混合、Atlas、索引及查询后，净新增正文 19,387 行。20 项交付声明传递公理均为 `propext`、`Classical.choice`、`Quot.sound`。锁定版增量构建通过，存在风格和过时名称等警告。未作冷启动重放。原 Comparator 仅有完整趋零声明，未运行同题比较。没有待核的主结论或外部阻塞。阶段细节见 [历程](History.md)，资源读数属于共享账号，不按本任务计费。
 

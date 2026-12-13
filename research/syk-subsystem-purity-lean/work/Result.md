@@ -1,6 +1,6 @@
 # 主定理与原稿对照
 
-证明固定在 `4d1de96db67f5b2de3bd6b906a8a253f723b0650`。从 [SYK](../output/SYK.lean) 单独导入，实际 [交付查询](../output/SYK/DeliveryAudit.lean) 给出 [20 条完整 Lean 类型和传递公理](audit/DeliveryAudit.txt)。全部只列 `propext`、`Classical.choice` 和 `Quot.sound`。下文列出同一组声明的可读形式，统一省去 `SYK.` 前缀，补全四处节变量，无隐藏类型类或系统尺寸假设。`∂μ` 表示按测度 $\mu$，`μ.real` 为实数概率，`μ` 本身在非负扩充实数中取值。`atTop` 表示沿自然数趋于无穷。
+证明固定在 `4f018ce9560b9e8fb0ccffec36b12e0643a6936a`。从 [SYK](../output/SYK.lean) 单独导入，实际 [交付查询](../output/SYK/DeliveryAudit.lean) 给出 [20 条完整 Lean 类型和传递公理](audit/DeliveryAudit.txt)。全部只列 `propext`、`Classical.choice` 和 `Quot.sound`。下文列出同一组声明的可读形式，统一省去 `SYK.` 前缀，补全四处节变量，无隐藏类型类或系统尺寸假设。`∂μ` 表示按测度 $\mu$，`μ.real` 为实数概率，`μ` 本身在非负扩充实数中取值。`atTop` 表示沿自然数趋于无穷。
 
 **范围。** [纯度稿](../input/purity.md) 的 (2) 是任意态角度概率的等式。(25) 是真实四次 SYK 所有正宇称本征态的上界。(1) 给闭带迹范数缺陷一个严格介于零与一之间的阈值。后两条没有匹配下界。完整 [Atlas 目标](../input/atlas/Challenge.lean.txt) 要求每个正阈值都成立，仍未证明。
 

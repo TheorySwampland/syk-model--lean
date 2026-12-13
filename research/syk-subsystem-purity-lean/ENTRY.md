@@ -2,7 +2,7 @@
 
 ## 当前结果
 
-已完成任意态 Haar 纯度最优尾率、真空匹配、真实四次 SYK 的全谱上界与闭带正常数阈值，以及可测不变选态的次指数结论。固定版 `4d1de96` 的 [交付入口](output/SYK/DeliveryAudit.lean) 只导入 `SYK`，20 条声明均已实编并核查传递公理。**完整 Atlas 趋零目标仍未解决。**
+已完成任意态 Haar 纯度最优尾率、真空匹配、真实四次 SYK 的全谱上界与闭带正常数阈值，以及可测不变选态的次指数结论。固定版 `4f018ce` 的 [交付入口](output/SYK/DeliveryAudit.lean) 只导入 `SYK`，20 条声明均已实编并核查传递公理。**完整 Atlas 趋零目标仍未解决。**
 
 * 核对声明、可测性、空带约定与原稿式号，见 [定理与引理对照](work/Result.md)、[选态](work/Selected.md) 和 [规模插值](work/Growth.md)。
 * 复核类型与公理，见 [实际输出](work/audit/DeliveryAudit.txt)、[原始日志](work/audit/Delivery.log) 和 [验收说明](work/Audit.md)。
