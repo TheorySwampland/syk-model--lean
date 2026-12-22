@@ -3,7 +3,7 @@
 | 材料 | 来源及用途 |
 | --- | --- |
 | [题面](problem.md) | research-atlas-cache 的 0063，取自 `72365f2cf9c6253471fa8b079e236e2eae4af1eb`。保留全部量词。 |
-| [角度稿](angular.md) 与 [纯度稿](purity.md) | 同提交的 [20261211-exceptional-eigenstate](https://github.com/ACACIA0047/research-atlas-cache/tree/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate)。证明蓝图，不能作为 Lean 公理。 |
+| [角度稿](angular.md) 与 [纯度稿](purity.md) | 同提交的 [20261211-exceptional-eigenstate](https://github.com/TheorySwampland/research-atlas-cache/tree/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate)。证明蓝图，不能作为 Lean 公理。 |
 | [后续变动](4aa1bf5.patch) | `4aa1bf58042368b64340adeabb1ae8e98bc13b53` 仅追加最大本征值一节。 |
 | [旧题面](original/63-syk-strong-subsystem-eth.md)、[选态](original/selected-subsystem-eth.md)、[报告](original/report.md) | syk-r-concentration 仓库 `411fd04ba45ef1d7f078fe6322e1879fbd144ae1` 的 syk-strong-subsystem-eth。选态式 (2) 的断行应读为非空偶子集。 |
 | [有限维基础](original/finite-n-foundation.md) | syk-r-concentration 仓库 `2a42bc063500161827d075c5dac8dc182c114a87`，只用于正宇称单谱等共用论证。 |
