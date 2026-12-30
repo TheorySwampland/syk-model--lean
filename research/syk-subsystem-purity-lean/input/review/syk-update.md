@@ -1,6 +1,6 @@
 # SYK Subsystem and Quartic Bound
 
-[Lean Formalization](../STATUS.state.md) · [前次评估](partial-spectral.md) · [查重](../screen/spectral.md) · 2026-12-12 11:19
+Lean Formalization · [前次评估](../../../../../../research-task/task/research-swarm/lean/review/partial-spectral.md) · [查重](../../../../../../research-task/task/research-swarm/lean/screen/spectral.md) · 2026-12-12 11:19
 
 **新数学优先 #63 任意态旋转后约化纯度的最优大偏差率及 SYK 全带推论。Lean 可先启动 #63 的选态定理。#5 只作可选附录。** 两个旧稿的核心不等式和 [#63 新稿][supp63] 的两条角度速率通过纸面复核。旧选态定理保留有限样本常数，允许阈值随尺寸缩小。#5 的星形估计可由同类向量族的简单对照改进，单独成稿的增量偏小。两项都没有证明 Atlas 的原命题。本次只审稿与核对库接口，未构建、未作公理审计。
 
@@ -73,7 +73,7 @@ $$
 
 ## Prior Work
 
-[Wehner–Winter](https://arxiv.org/abs/0710.1185v2) 的反对易观测量界和 [Welch 界][welch] 都属标准输入。[He 定理 1.1](https://arxiv.org/html/2609.35024v1) 控制确定方向去局域化，局部投影的秩随 $D$ 增长。[Huang–Tan–Yao](https://arxiv.org/abs/2409.07043v1) 研究宏观子系统熵亏损。[随机费米 Gaussian 态](https://arxiv.org/abs/2609.15739v1) 的分布结果限于特殊态族。[Benigni–Cipolloni](https://arxiv.org/html/2608.03771v3) 在弱去局域化一节给定阶 Clifford 矩阵元平方平均的上界。结合[上一轮论文与 Hexagon 检索](../screen/spectral.md)，未定位到上述精确选态尾界或 $N=18$ 纯态下界的同题论文。不同表述的既有结果仍可能覆盖它们。
+[Wehner–Winter](https://arxiv.org/abs/0710.1185v2) 的反对易观测量界和 [Welch 界][welch] 都属标准输入。[He 定理 1.1](https://arxiv.org/html/2609.35024v1) 控制确定方向去局域化，局部投影的秩随 $D$ 增长。[Huang–Tan–Yao](https://arxiv.org/abs/2409.07043v1) 研究宏观子系统熵亏损。[随机费米 Gaussian 态](https://arxiv.org/abs/2609.15739v1) 的分布结果限于特殊态族。[Benigni–Cipolloni](https://arxiv.org/html/2608.03771v3) 在弱去局域化一节给定阶 Clifford 矩阵元平方平均的上界。结合[上一轮论文与 Hexagon 检索](../../../../../../research-task/task/research-swarm/lean/screen/spectral.md)，未定位到上述精确选态尾界或 $N=18$ 纯态下界的同题论文。不同表述的既有结果仍可能覆盖它们。
 
 ## Lean Interface
 
@@ -90,7 +90,7 @@ $$
 
 **更正前估。** `SphericalProjection.lean` 直接给出阈值 $t/\sqrt d$ 的双侧界 $2e^{-t^2/2}$，取 $t=\varepsilon\sqrt{d/K_m}$ 即保留原稿常数。无需沿用前次的 $1/32$ 或重证偶矩。该文件依赖 TauCeti 的球面测度和 Beta 分布，不能当成单文件 Mathlib 引理。
 
-按[校准口径](calibration.md)扣除原样移植与定义副本，**#63 单独 11–23 千行，#5 单独 3.5–7 千行，合做 12.5–26 千行**，折合 codex4 周额度约 1.25%–2.6%。只做共用、局部展开与尾界约 5.5–11 千行，须外给单谱可测投影、保律和旋转协变，尚未落实到实际 SYK。#5 如追加单重能级逐坐标导数，[`hasDerivAt_pencil_eigenvalues₀_of_simple`][hf] 可用，另估 0.5–1.5 千行。各项均不含密度极限、角度最优速率或全题。
+按[校准口径](https://github.com/TheorySwampland/planar-n4-amplitude--lean/blob/main/research/six-point-monotonicity-lean/work/calibration.md)扣除原样移植与定义副本，**#63 单独 11–23 千行，#5 单独 3.5–7 千行，合做 12.5–26 千行**，折合 codex4 周额度约 1.25%–2.6%。只做共用、局部展开与尾界约 5.5–11 千行，须外给单谱可测投影、保律和旋转协变，尚未落实到实际 SYK。#5 如追加单重能级逐坐标导数，[`hasDerivAt_pencil_eigenvalues₀_of_simple`][hf] 可用，另估 0.5–1.5 千行。各项均不含密度极限、角度最优速率或全题。
 
 ## Haar Estimate
 
@@ -117,33 +117,33 @@ $$
 
 **立项顺序。** 优先把纯度最优率与 SYK 全带推论作为同一数学成果。形式化从公共 Clifford、局部展开及旧选态起步，可提前独立交付。后续先核标架条件积分与低秩投影，再接纯度替换和真空下界。单项式高次矩的整条证明无需作为纯度的前置。合做最后一行约占 codex4 周额度 3.7%–8.5%，不含 #5。未以实际编译或完整依赖移植验证上下端。
 
-[supp63]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/ATTEMPT.md
-[sel]: https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/selected-subsystem-eth.md
+[supp63]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/ATTEMPT.md
+[sel]: https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/selected-subsystem-eth.md
 [atlas]: https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/lean/ResearchAtlas/Foundation/SYK.lean
 [def63]: https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/lean/ResearchAtlas/Atlas0063SykStrongSubsystemEth/Definition.lean
-[simple]: https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/finite-n-foundation.md
-[angular]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md
-[pu1]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L13-L34
-[ang1]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md#L29-L107
-[ang2]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md#L108-L152
-[ang3]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md#L154-L273
-[ang4]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md#L275-L321
-[pu2]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L36-L111
-[pu3]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L113-L187
-[pu4]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L189-L272
-[pu5]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L274-L304
-[pu6]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L306-L339
-[ang5]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md#L323-L341
-[pu7]: https://github.com/ACACIA0047/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L341-L373
-[old1]: https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/output/report.md#L216-L227
-[pureNext]: https://github.com/ACACIA0047/research-atlas-cache/blob/4aa1bf58042368b64340adeabb1ae8e98bc13b53/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L375-L452
-[star]: https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/star-gram-density.md
-[size]: https://github.com/ACACIA0047/research-atlas-cache/blob/1fd96baf546ea283cbe6dde32199ad6bc83ce2dd/problem/0005-syk-sine2-universality/attempt/20261211-spectral-averaging/size26.md
+[simple]: https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/finite-n-foundation.md
+[angular]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md
+[pu1]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L13-L34
+[ang1]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md#L29-L107
+[ang2]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md#L108-L152
+[ang3]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md#L154-L273
+[ang4]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md#L275-L321
+[pu2]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L36-L111
+[pu3]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L113-L187
+[pu4]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L189-L272
+[pu5]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L274-L304
+[pu6]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L306-L339
+[ang5]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/angular.md#L323-L341
+[pu7]: https://github.com/TheorySwampland/research-atlas-cache/blob/72365f2cf9c6253471fa8b079e236e2eae4af1eb/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L341-L373
+[old1]: https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/output/report.md#L216-L227
+[pureNext]: https://github.com/TheorySwampland/research-atlas-cache/blob/4aa1bf58042368b64340adeabb1ae8e98bc13b53/problem/0063-syk-strong-subsystem-eth/attempt/20261211-exceptional-eigenstate/purity.md#L375-L452
+[star]: https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/star-gram-density.md
+[size]: https://github.com/TheorySwampland/research-atlas-cache/blob/1fd96baf546ea283cbe6dde32199ad6bc83ce2dd/problem/0005-syk-sine2-universality/attempt/20261211-spectral-averaging/size26.md
 [def5]: https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/lean/ResearchAtlas/Atlas0005SykSine2Universality/Definition.lean
-[density]: https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/density-geometry.md
-[flat]: https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/density-upper-bound.md
-[supp5]: https://github.com/ACACIA0047/research-atlas-cache/blob/1fd96baf546ea283cbe6dde32199ad6bc83ce2dd/problem/0005-syk-sine2-universality/attempt/20261211-spectral-averaging/ATTEMPT.md
-[contact]: https://github.com/ACACIA0047/research-atlas-cache/blob/d3b677597e72d3e0fba4162038fd2019294be760/problem/0005-syk-sine2-universality/attempt/20261211-spectral-averaging/contact.md
+[density]: https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/density-geometry.md
+[flat]: https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/density-upper-bound.md
+[supp5]: https://github.com/TheorySwampland/research-atlas-cache/blob/1fd96baf546ea283cbe6dde32199ad6bc83ce2dd/problem/0005-syk-sine2-universality/attempt/20261211-spectral-averaging/ATTEMPT.md
+[contact]: https://github.com/TheorySwampland/research-atlas-cache/blob/d3b677597e72d3e0fba4162038fd2019294be760/problem/0005-syk-sine2-universality/attempt/20261211-spectral-averaging/contact.md
 [welch]: https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Geometry/CohnElkies/WelchBound.lean#L69-L80
 [oai]: https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Probability/InvariantIsing/Gaussian/GaussianPatternRotation.lean
 [oai2]: https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Analysis/LaughlinFock/Covariance.lean

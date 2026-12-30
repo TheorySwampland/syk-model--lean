@@ -2,7 +2,7 @@
 
 Status: an elementary conditional sphere argument gives exponential fixed-index subsystem tails and uniform convergence over any subexponential family of eigenvalue indices selected invariantly under Majorana rotations. It strengthens the previous second-moment weak theorem and improves the thermal-support quasimode threshold to $C_m\sqrt{\log N/N}$. The full central band contains exponentially many indices, so this does not decide the specified strong subsystem ETH proposition. The derivation awaits independent review.
 
-The [entry](../ENTRY.md) was reread in full. The proof uses the exact spin invariance of the iid quartic ensemble, almost-sure simplicity in the selected sector, and the anticommuting-family inequality already used in [the weak subsystem theorem](literature-route.md). No dynamical or microscopic-gap estimate is needed.
+The [entry](../../ENTRY.md) was reread in full. The proof uses the exact spin invariance of the iid quartic ensemble, almost-sure simplicity in the selected sector, and the anticommuting-family inequality already used in the weak subsystem theorem. No dynamical or microscopic-gap estimate is needed.
 
 ## A conditional sphere tail for every even degree
 
@@ -139,7 +139,7 @@ For fixed $\varepsilon>0$, the exceptional fraction is exponentially small with 
 
 ## Improved thermal support of polarized quasimodes
 
-The [thermal-support construction](thermal-support-quasimode.md) used a weak second moment to discard all eigenstates with defect above $N^{-a}$, $a<1/4$. Equation (4) improves that threshold.
+The [thermal-support construction](https://github.com/TheorySwampland/syk-r-concentration/blob/main/research/syk-strong-subsystem-eth/work/thermal-support-quasimode.md) used a weak second moment to discard all eigenstates with defect above $N^{-a}$, $a<1/4$. Equation (4) improves that threshold.
 
 Fix any $\gamma>1/2$ and set
 
