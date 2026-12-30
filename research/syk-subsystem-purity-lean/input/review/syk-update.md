@@ -1,6 +1,6 @@
 # SYK Subsystem and Quartic Bound
 
-Lean Formalization · [前次评估](../../../../../../research-task/task/research-swarm/lean/review/partial-spectral.md) · [查重](../../../../../../research-task/task/research-swarm/lean/screen/spectral.md) · 2026-12-12 11:19
+Lean Formalization · [前次评估](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/review/partial-spectral.md) · [查重](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/screen/spectral.md) · 2026-12-12 11:19
 
 **新数学优先 #63 任意态旋转后约化纯度的最优大偏差率及 SYK 全带推论。Lean 可先启动 #63 的选态定理。#5 只作可选附录。** 两个旧稿的核心不等式和 [#63 新稿][supp63] 的两条角度速率通过纸面复核。旧选态定理保留有限样本常数，允许阈值随尺寸缩小。#5 的星形估计可由同类向量族的简单对照改进，单独成稿的增量偏小。两项都没有证明 Atlas 的原命题。本次只审稿与核对库接口，未构建、未作公理审计。
 
@@ -73,7 +73,7 @@ $$
 
 ## Prior Work
 
-[Wehner–Winter](https://arxiv.org/abs/0710.1185v2) 的反对易观测量界和 [Welch 界][welch] 都属标准输入。[He 定理 1.1](https://arxiv.org/html/2609.35024v1) 控制确定方向去局域化，局部投影的秩随 $D$ 增长。[Huang–Tan–Yao](https://arxiv.org/abs/2409.07043v1) 研究宏观子系统熵亏损。[随机费米 Gaussian 态](https://arxiv.org/abs/2609.15739v1) 的分布结果限于特殊态族。[Benigni–Cipolloni](https://arxiv.org/html/2608.03771v3) 在弱去局域化一节给定阶 Clifford 矩阵元平方平均的上界。结合[上一轮论文与 Hexagon 检索](../../../../../../research-task/task/research-swarm/lean/screen/spectral.md)，未定位到上述精确选态尾界或 $N=18$ 纯态下界的同题论文。不同表述的既有结果仍可能覆盖它们。
+[Wehner–Winter](https://arxiv.org/abs/0710.1185v2) 的反对易观测量界和 [Welch 界][welch] 都属标准输入。[He 定理 1.1](https://arxiv.org/html/2609.35024v1) 控制确定方向去局域化，局部投影的秩随 $D$ 增长。[Huang–Tan–Yao](https://arxiv.org/abs/2409.07043v1) 研究宏观子系统熵亏损。[随机费米 Gaussian 态](https://arxiv.org/abs/2609.15739v1) 的分布结果限于特殊态族。[Benigni–Cipolloni](https://arxiv.org/html/2608.03771v3) 在弱去局域化一节给定阶 Clifford 矩阵元平方平均的上界。结合[上一轮论文与 Hexagon 检索](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/lean/screen/spectral.md)，未定位到上述精确选态尾界或 $N=18$ 纯态下界的同题论文。不同表述的既有结果仍可能覆盖它们。
 
 ## Lean Interface
 
